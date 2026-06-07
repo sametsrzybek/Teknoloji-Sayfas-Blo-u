@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+    <head>
+        <meta charset="UTF-8">
+        <title>İletşim - TeknoBEK</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <header>
+            <h1>Yazar Başvuru Formu</h1>
+            <nav>
+                <a href="index.html">Ana Sayfa</a>
+            </nav>
+        </header>
+        <section>
+            <form action="#" method="post"> <!--FORUMUN NEREYE GİDECEĞİNİ BELİRLER-->
+                <fieldset> <!--GRUPLAMA-->
+                    <legend>Kişisel Bilgiler</legend> <!--GRUP İÇİNDEKİ BAŞLIK-->
+                    <label>Ad Soyad: <input type="text" name="Ad" required></label><br><br> <!-- REQUİRED=DOLDURMAK ZORUNLU-->
+                    <label>E-posta: <input type="email" name="Mail"></label><br><br>
+                    <label>Doğum Tarihi: <input type="date" name="Tarih"></label><br><br>
+                </fieldset>
+
+                <fieldset>
+                    <legend>İlgi Alanlarınız</legend>
+                    <input type="checkbox" name="donanim">Donanım
+                    <input type="checkbox" name="yazilim">Yazılım
+                    <input type="checkbox" name="oyun">Oyun
+                    <input type="checkbox" name="yapayzeka">Yapay zeka
+                </fieldset>
+
+                <fieldset>
+                    <legend>Deneyim Düzeyi</legend>
+                    <input type="radio" name="seviye">Başlangıç
+                    <input type="radio" name="seviye">Orta
+                    <input type="radio" name="seviye">Uzman
+                </fieldset>
+
+                <label>Neden yazar olmak istiyorsunuz?<br>
+                    <textarea name="mesaj" rows="5" cols="30"></textarea></label><br> <!--SATIR SAYISI VE SÜTUN SAYISI-->
+
+                    <button type="submit">Gönder</button>
+            </form>
+        </section>
+    </body>
+</html>
